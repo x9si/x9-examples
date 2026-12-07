@@ -20,7 +20,7 @@ Check signup.host_open and signup.host_invite_required in GET /health for curren
 Production MCP: https://prod-mcp.x9si.com/mcp. Production REST API: https://prod-api.x9si.com. search_offers, fit_model and get_market_price need no key. For quotes and rentals add the header `Authorization: Bearer <capped X9 API key>`. Whether an offer is bookable can change; check `GET /v1/offers`.
 
 ## The six call agent flow (from llms.txt)
-1. `GET /v1/offers` (no key): every live offer, all in price per hour
+1. `GET /v1/offers` (no key): offers, priced per hour
 2. `POST /v1/quotes {offer_id, max_runtime_s, image}`: a free quote, maximum hold shown
 3. `POST /v1/instances {quote_id}`: holds the worst case, starts the box
 4. `GET /v1/resources/{id}?wait_s=60`: long poll until status is `running`
