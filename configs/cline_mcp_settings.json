@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "x9": {
+      "type": "streamableHttp",
+      "url": "https://prod-mcp.x9si.com/mcp",
+      "headers": {
+        "Authorization": "Bearer x9k_REPLACE_WITH_CAPPED_SUB_KEY"
+      },
+      "disabled": false
+    }
+  }
+}

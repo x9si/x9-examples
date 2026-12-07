@@ -1,0 +1,4 @@
+# ~/.codex/config.toml
+[mcp_servers.x9]
+url = "https://prod-mcp.x9si.com/mcp"
+bearer_token_env_var = "X9_API_KEY"   # a capped sub key (x9k_...)

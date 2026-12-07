@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "x9": {
+      "url": "https://prod-mcp.x9si.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${env:X9_API_KEY}"
+      }
+    }
+  }
+}

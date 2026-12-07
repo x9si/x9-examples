@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "x9": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://prod-mcp.x9si.com/mcp",
+        "--header",
+        "Authorization:${X9_AUTH}"
+      ],
+      "env": {
+        "X9_AUTH": "Bearer x9k_REPLACE_WITH_CAPPED_SUB_KEY"
+      }
+    }
+  }
+}
